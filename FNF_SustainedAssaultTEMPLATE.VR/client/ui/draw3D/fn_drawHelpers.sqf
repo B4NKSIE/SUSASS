@@ -47,7 +47,7 @@ if (isNil "fnf_ui") then {
     [{missionNamespace getVariable ["east_MSP_2", objNull]},"Control Point 2",ICON_RALLY,false,east],
     [{missionNamespace getVariable ["east_MSP_3", objNull]},"Control Point 3",ICON_RALLY,false,east],
     [{missionNamespace getVariable ["east_MSP_4", objNull]},"Control Point 4",ICON_RALLY,false,east],
-    [{missionNamespace getVariable ["east_MSP_5", objNull]},"Comms Station",ICON_RALLY,false,east],
+    //[{missionNamespace getVariable ["east_MSP_5", objNull]},"Comms Station",ICON_RALLY,false,east],
     [{missionNamespace getVariable ["OPF_servicePoint", objNull]},MSG_SERVICEPOINT,ICON_REPAIR,false,east],
     [{missionNamespace getVariable ["OPF_boats", objNull]},MSG_BOATS,ICON_BOATS, true,east],
     [{missionNamespace getVariable ["OPF_armedBoats", objNull]},MSG_ARMEDBOATS,ICON_BOATS, true,east],
@@ -69,7 +69,7 @@ if (isNil "fnf_ui") then {
     [{missionNamespace getVariable ["west_MSP_2", objNull]},"Control Point 2",ICON_RALLY,false,west],
     [{missionNamespace getVariable ["west_MSP_3", objNull]},"Control Point 3",ICON_RALLY,false,west],
     [{missionNamespace getVariable ["west_MSP_4", objNull]},"Control Point 4",ICON_RALLY,false,west],
-    [{missionNamespace getVariable ["west_MSP_5", objNull]},"Comms Station",ICON_RALLY,false,west],
+    //[{missionNamespace getVariable ["west_MSP_5", objNull]},"Comms Station",ICON_RALLY,false,west],
     [{missionNamespace getVariable ["BLU_servicePoint", objNull]},MSG_SERVICEPOINT,ICON_REPAIR,false,west],
     [{missionNamespace getVariable ["BLU_boats", objNull]},MSG_BOATS,ICON_BOATS, true,west],
     [{missionNamespace getVariable ["BLU_armedBoats", objNull]},MSG_ARMEDBOATS,ICON_BOATS, true,west],
@@ -109,8 +109,10 @@ private _handle = [
     } forEach (fnf_ui getVariable "HelperTargets");
 
   
-
-
+    if (player distance west_MSP_5 <= 300) then {
+    private _targetPositionAGLTop = _target modelToWorldVisual [0,0,3];
+    drawIcon3D[ICON_RALLY, [1, 1, 1, 0.8], west_MSP_5, 0.3 / (getResolution select 5), 0.3 / (getResolution select 5), 0, "Comms Station", true, 0.02 / (getResolution select 5), "PuristaBold", "center"];
+    };
   },
   0, // delay
   [], // args

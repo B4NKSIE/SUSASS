@@ -1,5 +1,5 @@
-author = "Banks";
-onLoadName = "SUSASS:TITOGRAD";
+author = "Mission Maker";
+onLoadName = "SUSASS:NAME";
 onLoadMission = "Move, fight, die, repeat.";
 loadScreen = "fnfpaa.paa";
 
