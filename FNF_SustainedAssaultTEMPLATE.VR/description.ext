@@ -1,0 +1,48 @@
+author = "Banks";
+onLoadName = "SUSASS:TITOGRAD";
+onLoadMission = "Move, fight, die, repeat.";
+loadScreen = "fnfpaa.paa";
+
+
+class CfgDebriefing 
+{  
+    class Unbalanced
+    {
+        title = "Teams Unbalanced!";
+        subtitle = "Please reslot on the team with fewest players.";
+        description = "";
+        pictureBackground = "";
+        picture = "b_inf";
+        pictureColor[] = {0.0,0.3,0.6,1};
+    };
+};
+
+
+#include "description\definitions_SA.hpp"
+#include "description\cfgEventHandlers.hpp"
+#include "description\cfgNotifications.hpp"
+#include "description\cfgSounds.hpp"
+#include "description\cfgFunctions.hpp"
+#include "description\cfgFNFORBAT.hpp"
+#include "description\cfgFNFLoadouts.hpp"
+#include "description\cfgVNArtillery.hpp"
+#include "client\ui\defines.hpp"
+#include "client\ui\RscTitlesDisplay.hpp"
+#include "client\ui\PauseMenuDisplays.hpp"
+#include "client\ui\InfoPanel.hpp"
+
+
+class CfgMusic
+{
+	track[]={};
+	class fnftheme{
+		name = "";
+		sound[] = {"fnftheme.ogg", db+10, 1.0};
+	};
+
+	class saoutro{
+		name = "";
+		sound[] = {"saoutro.ogg", db+10, 1.0};
+	};
+};
+
