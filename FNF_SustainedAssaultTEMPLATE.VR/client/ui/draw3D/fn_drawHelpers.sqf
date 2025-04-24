@@ -114,7 +114,7 @@ private _handle = [
     drawIcon3D[ICON_RALLY, [1, 1, 1, 0.8], west_MSP_5, 0.3 / (getResolution select 5), 0.3 / (getResolution select 5), 0, "Comms Station", true, 0.02 / (getResolution select 5), "PuristaBold", "center"];
     };
   },
-  0, // delay
+  1, // delay
   [], // args
   {}, // start code
   {}, // deletion code
