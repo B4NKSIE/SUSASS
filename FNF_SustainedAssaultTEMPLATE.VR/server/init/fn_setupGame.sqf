@@ -214,7 +214,6 @@ if (fnf_gameMode != "sustainedAssault") then {
 
 
 if (fnf_gameMode == "sustainedAssault") then {
-  call fnf_server_fnc_ambientFlyby;
 
   if (!isNil "safeZone_BLUFOR") then {
     fnf_safeZone_BLUFOR_marker = ["safeZone_BLUFOR_marker", safeZone_BLUFOR] call BIS_fnc_markerToTrigger;
