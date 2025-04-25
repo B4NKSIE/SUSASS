@@ -102,6 +102,7 @@ class CfgFNFLoadouts {
     #include "KITS\UNIFORMS\RHS_UNI_GEN_CRAZIES_2020.hpp"
     #include "KITS\UNIFORMS\RHS_UNI_GEN_CHINAURBAN_2020.hpp"
     #include "KITS\UNIFORMS\RHS_UNI_GEN_USAIRBOURNE_2020.hpp"
+    #include "KITS\UNIFORMS\RHS_UNI_GEN_SECTION20_DES_2020.hpp"    
     
 
     #include "KITS\UNIFORMS\VN_UNI_NLF_Vietcong.hpp"
