@@ -15,7 +15,7 @@
 #define RIFLE_GL_MAG RIFLE_MAG
 
 #define RIFLE_CE "rhs_weap_M590_5RD","rhs_weap_Izh18"
-#define RIFLE_CE_MAG "rhsusf_5Rnd_00Buck:10","rhsusf_5Rnd_Slug:10", "rhsgref_1Rnd_00Buck:20", "rhsgref_1Rnd_Slug:20"
+#define RIFLE_CE_MAG "rhsusf_5Rnd_Slug:10","rhsusf_5Rnd_00Buck:10","rhsgref_1Rnd_Slug:20","rhsgref_1Rnd_00Buck:20"
 
 // UGL types - these should be classnames of items compatible with RIFLE_GL
 // note: "type" here, if using a definition, MUST not have quotes around it. only the classname.
