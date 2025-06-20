@@ -14,7 +14,7 @@ fnf_fortify_objArr = [];
   {
     if (isNull _x) then {fnf_fortify_objArr = fnf_fortify_objArr - [_x]};
   } forEach fnf_fortify_objArr;
-}, [], 15] call CBA_fnc_waitAndExecute;
+}, [], 15] call CBA_fnc_waitAndExecute; 
 
 if (fnf_gameMode == "connection" || fnf_gameMode == "neutralSector") exitWith {};
 //if (!(playerSide == fnf_defendingSide) || fnf_fortifyPoints <= 0) exitWith {};

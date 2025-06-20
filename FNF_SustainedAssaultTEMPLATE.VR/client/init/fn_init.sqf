@@ -158,7 +158,7 @@ if (fnf_gameMode != "sustainedAssault") then {
     call fnf_fnc_fortifyClient;
   };
   if (fnf_gameMode == "sustainedAssault") then {
-    call fnf_fnc_fortifyClient;
+    //call fnf_fnc_fortifyClient;
   };
   player enableSimulation true;
 }] call CBA_fnc_waitUntilAndExecute;

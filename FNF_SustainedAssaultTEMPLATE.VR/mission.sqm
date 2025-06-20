@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=8536;
+		nextID=8560;
 	};
 	class Camera
 	{
-		pos[]={4723.6055,14.235204,4705.9204};
-		dir[]={-0.60383844,-0.48034364,0.63612533};
-		up[]={-0.33069918,0.87707824,0.34838149};
-		aside[]={0.72527546,1.3061799e-07,0.68846202};
+		pos[]={4667.1118,13.913175,4615.3027};
+		dir[]={0.2286275,-0.58857185,0.77544361};
+		up[]={0.16644759,0.80844492,0.56454593};
+		aside[]={0.95917928,0,-0.28279909};
 	};
 };
 binarizationWanted=0;
@@ -377,7 +377,7 @@ class Mission
 					position[]={37644.699,892.36719,39997.375};
 					name="ambient_helispawn_2";
 					type="c_air";
-					angle=185.52466;
+					angle=185.52463;
 					id=9570;
 					atlOffset=887.36719;
 				};
@@ -387,7 +387,7 @@ class Mission
 					position[]={37654.328,847.45538,40096.91};
 					name="ambient_helispawn_1";
 					type="c_air";
-					angle=185.52466;
+					angle=185.52463;
 					id=9571;
 					atlOffset=842.45538;
 				};
@@ -397,7 +397,7 @@ class Mission
 					position[]={37554.793,1471.54,40106.539};
 					name="ambient_helispawn_4";
 					type="c_air";
-					angle=185.52466;
+					angle=185.52463;
 					id=9572;
 					atlOffset=1466.54;
 				};
@@ -407,7 +407,7 @@ class Mission
 					position[]={37545.164,1114.8389,40007.004};
 					name="ambient_helispawn_3";
 					type="c_air";
-					angle=185.52466;
+					angle=185.52463;
 					id=9573;
 					atlOffset=1109.8389;
 				};
@@ -1489,7 +1489,7 @@ class Mission
 				{
 					dataType="Trigger";
 					position[]={4486.9087,5,3595.2598};
-					angle=-3.1163049;
+					angle=-3.1163044;
 					class Attributes
 					{
 						name="safeZone_OPFOR";
@@ -2459,7 +2459,7 @@ class Mission
 				{
 					dataType="Trigger";
 					position[]={4632.71,5,4926.3423};
-					angle=-1.5722773;
+					angle=-1.5722771;
 					class Attributes
 					{
 						name="zoneTrigger";
@@ -2824,7 +2824,7 @@ class Mission
 			alpha=0.69908476;
 			a=4;
 			b=4;
-			angle=186.4847;
+			angle=186.48466;
 			id=9639;
 		};
 		class Item17
@@ -2852,7 +2852,7 @@ class Mission
 			alpha=0.69908476;
 			a=4;
 			b=4;
-			angle=228.33276;
+			angle=228.33269;
 			id=9647;
 		};
 		class Item19
@@ -7783,7 +7783,7 @@ class Mission
 			type="respawn_unknown";
 			a=1.5;
 			b=1.5;
-			angle=185.52466;
+			angle=185.52463;
 			id=9745;
 		};
 		class Item32
@@ -7795,7 +7795,7 @@ class Mission
 			type="respawn_unknown";
 			a=1.5;
 			b=1.5;
-			angle=185.52466;
+			angle=185.52463;
 			id=9746;
 		};
 		class Item33
@@ -7807,7 +7807,7 @@ class Mission
 			type="respawn_unknown";
 			a=1.5;
 			b=1.5;
-			angle=185.52466;
+			angle=185.52463;
 			id=9747;
 		};
 		class Item34
@@ -7897,7 +7897,7 @@ class Mission
 			alpha=0.74567956;
 			a=1.5;
 			b=1.5;
-			angle=113.76702;
+			angle=113.76698;
 			id=9754;
 		};
 		class Item41
@@ -7923,7 +7923,7 @@ class Mission
 			alpha=0.74567956;
 			a=1.5;
 			b=1.5;
-			angle=207.12755;
+			angle=207.12752;
 			id=9756;
 		};
 		class Item43
@@ -7972,7 +7972,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4786.4775,5.0014391,5040.8599};
-								angles[]={0,5.4827294,0};
+								angles[]={0,2.3497891,-0};
 							};
 							side="Civilian";
 							flags=7;
@@ -8081,8 +8081,8 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={4783.7568,5.0014391,5041.8213};
-								angles[]={0,1.0212046,0};
+								position[]={4789.1914,5.0014391,5039.8745};
+								angles[]={0,4.1714697,-0};
 							};
 							side="Civilian";
 							flags=7;
@@ -8201,8 +8201,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4791.1069,5.1630635,5043.7949};
-						angles[]={0,4.0177498,0};
+						position[]={4781.8218,5.1630635,5037.8628};
+						angles[]={0,0.88479698,-0};
 					};
 					side="Empty";
 					flags=4;
@@ -8249,8 +8249,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4790.1465,5.1630635,5044.8418};
-						angles[]={0,3.4678566,0};
+						position[]={4782.7759,5.1630635,5036.8164};
+						angles[]={0,0.33490118,-0};
 					};
 					side="Empty";
 					flags=4;
@@ -8297,8 +8297,8 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4786.9956,7.9036016,5042.1914};
-						angles[]={0,3.1378982,0};
+						position[]={4785.9468,7.9036016,5039.4316};
+						angles[]={0,0.0049439138,-0};
 					};
 					side="Empty";
 					flags=5;
@@ -8359,8 +8359,8 @@ class Mission
 					dataType="Logic";
 					class PositionInfo
 					{
-						position[]={4786.9067,5,5048.7339};
-						angles[]={0,3.1585686,0};
+						position[]={4785.9824,5,5032.8926};
+						angles[]={0,0.025613386,-0};
 					};
 					areaSize[]={8.823,0,20.266001};
 					areaIsRectangle=1;
@@ -8410,8 +8410,8 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={4786.3325,5.0014391,5041.4507};
-								angles[]={0,1.4529054,0};
+								position[]={4786.6162,5.0014391,5040.2671};
+								angles[]={0,4.6031618,-0};
 							};
 							side="Civilian";
 							flags=7;
@@ -8550,8 +8550,8 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={4788.9443,5.0014391,5042.3638};
-								angles[]={0,4.5405812,0};
+								position[]={4783.999,5.0014391,5039.3755};
+								angles[]={0,1.4076308,-0};
 							};
 							side="Civilian";
 							flags=7;
@@ -8686,8 +8686,8 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={4783.313,6.7897863,5036.3154};
-				angles[]={0,3.6869366,0};
+				position[]={4789.6816,6.7897863,5045.2813};
+				angles[]={0,0.55398214,-0};
 			};
 			side="Empty";
 			flags=4;
@@ -9290,7 +9290,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={4663.5532,5.0108399,4565.9028};
-						angles[]={-0,1.9174478,0};
+						angles[]={0,1.9174478,0};
 					};
 					side="Empty";
 					flags=4;
@@ -9337,7 +9337,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={4680.2759,5.0108399,4565.9028};
-						angles[]={-0,5.0224104,0};
+						angles[]={0,5.0224104,0};
 					};
 					side="Empty";
 					flags=4;
@@ -9384,7 +9384,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={4700.8574,5.0108399,4563.9736};
-						angles[]={-0,3.5608165,0};
+						angles[]={0,3.5608165,0};
 					};
 					side="Empty";
 					flags=4;
@@ -9431,7 +9431,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={4727.8706,5.0108399,4564.6167};
-						angles[]={-0,2.1399629,0};
+						angles[]={0,2.1399629,0};
 					};
 					side="Empty";
 					flags=4;
@@ -9478,7 +9478,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={4747.166,5.0108399,4565.2598};
-						angles[]={-0,2.7597849,0};
+						angles[]={0,2.7597849,0};
 					};
 					side="Empty";
 					flags=4;
@@ -10024,7 +10024,7 @@ class Mission
 								class data
 								{
 									singleType="BOOL";
-									value=1;
+									value=0;
 								};
 							};
 						};
@@ -10036,7 +10036,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4687.6821,5.8306355,4623.0796};
+						position[]={4687.6821,5.8306355,4623.0801};
 						angles[]={0,5.0114512,0};
 					};
 					side="Empty";
@@ -10228,7 +10228,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4670.8174,5.8532019,4625.1865};
+						position[]={4670.6104,5.8532019,4625.2896};
 						angles[]={0.0034033919,1.8667518,0};
 					};
 					side="Empty";
@@ -10276,7 +10276,7 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={4670.8955,5.8532019,4625.1943};
+						position[]={4670.6782,5.8532019,4625.2222};
 						angles[]={0.0034033919,1.8667692,0};
 					};
 					side="Empty";

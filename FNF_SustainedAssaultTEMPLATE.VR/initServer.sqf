@@ -337,9 +337,9 @@ nul = [fnf_sector_1] spawn {
   _newterms = _terms - _oldterm;
   _newterm = selectRandom _newterms;
   _newpos = getPosATL (_newterm);
-  uisleep 270;
+  uisleep 27;
   ["ControlPoint", ["", "Comms Station will move in 30 seconds!"]] remoteExec ["BIS_fnc_showNotification"];
-  uisleep 30;
+  uisleep 3;
   spawnflag_5 setPosATL _newpos;
   west_MSP_5 setPosATL _newpos;
   east_MSP_5 setPosATL _newpos;
