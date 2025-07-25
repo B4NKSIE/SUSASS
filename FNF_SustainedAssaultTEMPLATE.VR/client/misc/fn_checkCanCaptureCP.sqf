@@ -34,4 +34,4 @@ if (_side == EAST) then {
 
 };
 
-if (_currentCPs < _permittedCPs) then {true} else {["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;  false};
+if (_currentCPs < _permittedCPs) then {true} else {false}; 

@@ -16,10 +16,23 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
 
 			
      
-			{ ["ControlPoint", ["", Format["Control Point 1 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
-       "spawnmk_1" setMarkerColor "Default";
-       "OPFSpawnFlag_1" setMarkerAlpha 0;"BLUSpawnFlag_1" setMarkerAlpha 0;
-       "spawntext_1" setMarkerColor "Default";},
+			{ 
+
+          switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
+          {  
+          case true: { 
+         ["ControlPoint", ["", Format["Control Point 1 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
+          "spawnmk_1" setMarkerColor "Default";
+          "OPFSpawnFlag_1" setMarkerAlpha 0;"BLUSpawnFlag_1" setMarkerAlpha 0;
+          "spawntext_1" setMarkerColor "Default";
+          };  
+          case false: {
+              ["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;
+          };  
+          };
+
+
+      },
       {}, 
 			{ 
 	      ["ControlPoint", ["", Format["Control Point 1 has been captured by %1 for %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
@@ -55,10 +68,20 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
 			"_this distance _target < 5",
 				"(_caller distance _target < 5) && ([playerSide] call fnf_fnc_checkCanCaptureCP == true)",
 		
-      {["ControlPoint", ["", Format["Control Point 2 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
-       "spawnmk_2" setMarkerColor "Default";
-       "OPFSpawnFlag_2" setMarkerAlpha 0;"BLUSpawnFlag_2" setMarkerAlpha 0;
-       "spawntext_2" setMarkerColor "Default";},
+      {
+        switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
+          {  
+          case true: { 
+          ["ControlPoint", ["", Format["Control Point 2 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
+        "spawnmk_2" setMarkerColor "Default";
+        "OPFSpawnFlag_2" setMarkerAlpha 0;"BLUSpawnFlag_2" setMarkerAlpha 0;
+        "spawntext_2" setMarkerColor "Default";},
+          };  
+          case false: {
+              ["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;
+          };  
+          };
+
 				{},
 			{
 	      ["ControlPoint", ["", Format["Control Point 2 has been captured by %1 for %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
@@ -93,10 +116,20 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
 			"_this distance _target < 5",
 				"(_caller distance _target < 5) && ([playerSide] call fnf_fnc_checkCanCaptureCP == true)",
 
-      {["ControlPoint", ["", Format["Control Point 3 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
+      {
+         switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
+          {  
+          case true: { 
+                 ["ControlPoint", ["", Format["Control Point 3 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
        "spawnmk_3" setMarkerColor "Default";
        "OPFSpawnFlag_3" setMarkerAlpha 0;"BLUSpawnFlag_3" setMarkerAlpha 0;
        "spawntext_3" setMarkerColor "Default";},
+          };  
+          case false: {
+              ["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;
+          }; 
+          }; 
+
 						{},
 			{
 	      ["ControlPoint", ["", Format["Control Point 3 has been captured by %1 for %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
@@ -132,10 +165,21 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
 			"_this distance _target < 5",
 				"(_caller distance _target < 5) && ([playerSide] call fnf_fnc_checkCanCaptureCP == true)",
 			
-      {["ControlPoint", ["", Format["Control Point 4 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
+      {
+        
+         switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
+          {  
+          case true: { 
+        ["ControlPoint", ["", Format["Control Point 4 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
        "spawnmk_4" setMarkerColor "Default";
        "OPFSpawnFlag_4" setMarkerAlpha 0;"BLUSpawnFlag_4" setMarkerAlpha 0;
        "spawntext_4" setMarkerColor "Default";},
+          };  
+          case false: {
+              ["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;
+          };  
+          };  
+
 			{},
 			{
 	      ["ControlPoint", ["", Format["Control Point 4 has been captured by %1 for %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];

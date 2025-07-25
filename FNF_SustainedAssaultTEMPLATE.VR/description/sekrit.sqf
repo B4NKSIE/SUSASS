@@ -56,18 +56,32 @@ private _changelogStruct = format [
 
 
 fnf_ui_gameMechanicsDiary = [
-  ["Rearm/Repair", (
-    "<font size='14' shadow='1' color='" + COLOR3 + "'>Rearm/Repair</font><br/>" +
-    "
-- Rearm is possible via rearm trucks<br/>
-- ACE Interact with the truck and, provided your vehicle is close enough and is not already full on ammo, you will have the option to rearm it to full<br/>
-- ACE Interact with a plane while a rearm truck is nearby, and you will be able to reconfigure its pylons<br/>
-- You will only be able to select from the initial weapons it was given by the mission maker<br/>
-<br/><br/>
-- Only Engineers can repair all individual components of a vehicle, except for wheels which anyone can do<br/>
-- They will not need a toolkit to do so<br/>
-- Having an ACE Repair Facility placed will make anyone into an engineer, so they can park beside it and repair<br/>
-- Full Repairs, which is a main interaction > Full Repair option, will heal the whole vehicle at once (30s) and can only be initiated near a Repair Facility (by anyone, since the repair facility boosts them to Engineer)<br/>
+    ["Tiering System", (
+    "<font size='14' shadow='1' color='" + COLOR3 + "'>Tiering System</font><br/>" +
+    "The availability of certain stuff for each side scales with total player numbers, as follows:<br/><br/>
+  --- TIER 0 (1-5 Players) ---<br/>
+  Autorifleman Roles - 0<br/>
+  Machinegunner Roles - 0<br/>
+  Respawn Time - 10 seconds<br/>
+  Maximum Control Points - 1<br/><br/>
+  --- TIER 1 (6-11 Players) ---<br/>
+  Autorifleman Roles - 1<br/>
+  Machinegunner Roles - 0<br/>
+  Respawn Time - 20 seconds<br/>
+  Maximum Control Points - 2<br/><br/>
+  --- TIER 2 (12-19 Players) ---<br/>
+  Autorifleman Roles - 1<br/>
+  Machinegunner Roles - 1<br/>
+  Respawn Time - 30 seconds<br/>
+  Maximum Control Points - 3<br/><br/>
+  --- TIER 3 (20+ Players) ---<br/>
+  Autorifleman Roles - 2<br/>
+  Machinegunner Roles - 2<br/>
+  Respawn Time - 40 seconds<br/>
+  Maximum Control Points - 4<br/><br/> 
+
+
+
 "
   )],
   ["Zone Protection/Restrictions", (
@@ -76,8 +90,6 @@ fnf_ui_gameMechanicsDiary = [
 - hashed markers on the map indicate safe zones, colored to reflect their owner<br/>
 - players are invincible and have access to the FNF Gear Selector while inside of their own safe zones<br/>
 - players are restricted from entering enemy safe zones<br/><br/>
-
-- during safe start, players may teleport to their forward zones, but must stay in main base or forward zone
 "
   )],
   ["Teleport Flagpoles", (
@@ -86,13 +98,9 @@ fnf_ui_gameMechanicsDiary = [
 - a teleportation flagpole is present within each main base zone<br/>
 - this is the respawn point for each side -- you'll go here if you die<br/><br/>
 
-- at mission start, players can use the basic rallypoint teleport at this flag via ACE-interact<br/>
-- this rallypoint teleport can take someone to their forward zone as well as back to base<br/><br/>
-
-- when safe start ends, additional teleport options may become available<br/>
-  - Mobile Spawn Point (a movable, destructible vehicle that will respawn itself when destroyed)<br/>
-  - in some cases, an airfield teleport where planes and helicopters may be kept<br/><br/>
-  - Control Point, a capturable (via ACE Interact) static rallypoint marked with a number and a flag.<br/><br/>
+- each main base flagpole has 2 options via ACE-interact:<br/>
+  - Rallypoint: this teleport can take someone to their permanent forward Spawn as well as back to base<br/><br/>
+  - Teleport Options: this provides a list of Control Points and the Comms Station.  These must be under your side's control in order to function.<br/>
 "
   )],
   ["Respawn System", (
