@@ -68,8 +68,11 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
 			"_this distance _target < 5",
 				"(_caller distance _target < 5) && ([playerSide] call fnf_fnc_checkCanCaptureCP == true)",
 		
-      {
-        switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
+
+
+{ 
+
+          switch (([playerSide] call fnf_fnc_checkCanCaptureCP)) do  
           {  
           case true: { 
           ["ControlPoint", ["", Format["Control Point 2 is being captured by %2%3", name _caller, playerSide call BIS_fnc_sideName, "!"]]] remoteExec ["BIS_fnc_showNotification"];
@@ -79,9 +82,11 @@ if !(fnf_gameMode == "sustainedAssault") exitWith {};
           };  
           case false: {
               ["<t align='center'>Your side already has the maximum permitted Control Points.</t>", "error", 7] call fnf_ui_fnc_notify;
-          }; 
-          }; 
-      };
+          };  
+          };
+
+
+      },
           
 
 				{},
