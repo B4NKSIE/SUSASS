@@ -16,14 +16,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=8608;
+		nextID=8632;
 	};
 	class Camera
 	{
-		pos[]={4703.9771,71.455879,4576.8447};
-		dir[]={-0.40171948,-0.42616767,0.81055707};
-		up[]={-0.18924552,0.90464425,0.38184428};
-		aside[]={0.8959955,1.4901161e-08,0.44406354};
+		pos[]={5375.1455,15.473657,6002.7935};
+		dir[]={0.30673045,-0.5290584,0.79121029};
+		up[]={0.19123393,0.84858537,0.49328735};
+		aside[]={0.93238729,0,-0.36146086};
 	};
 };
 binarizationWanted=0;
@@ -31,7 +31,7 @@ sourceName="FNF_SustainedAssaultTEMPLATE";
 addons[]=
 {
 	"A3_Ui_F",
-	"Desert",
+	"RSPN_Assets",
 	"ace_spectator",
 	"A3_Modules_F",
 	"A3_Modules_F_Multiplayer",
@@ -41,6 +41,7 @@ addons[]=
 	"A3_Modules_F_Curator_Multiplayer",
 	"A3_Modules_F_Curator_Curator",
 	"A3_Characters_F",
+	"VME_magazine_functions",
 	"rhsusf_c_troops",
 	"ace_compat_rhs_usf3",
 	"A3_Characters_F_Mark",
@@ -55,7 +56,6 @@ addons[]=
 	"A3_Soft_F_Orange_Van_02",
 	"rhs_c_a2port_car",
 	"UK3CB_Factions_TKM_O",
-	"UK3CB_Factions_Vehicles_LandRover",
 	"UK3CB_Factions_Vehicles_M939",
 	"A3_Props_F_Exp_A_Military_Equipment",
 	"CUP_Misc_e_Config",
@@ -76,8 +76,8 @@ class AddonsMetaData
 		};
 		class Item1
 		{
-			className="Desert";
-			name="Desert";
+			className="RSPN_Assets";
+			name="RSPN_Assets";
 		};
 		class Item2
 		{
@@ -123,97 +123,95 @@ class AddonsMetaData
 		};
 		class Item8
 		{
+			className="VME_magazine_functions";
+			name="VME_magazine_functions";
+		};
+		class Item9
+		{
 			className="rhsusf_c_troops";
 			name="RHSUSF Infantry & Equipment";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item9
+		class Item10
 		{
 			className="ace_compat_rhs_usf3";
 			name="ACE3 - RHS USAF Compatibility";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item10
+		class Item11
 		{
 			className="A3_Characters_F_Mark";
 			name="Arma 3 Marksmen - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item11
+		class Item12
 		{
 			className="A3_Structures_F_Argo";
 			name="Arma 3 Malden - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item12
+		class Item13
 		{
 			className="A3_Characters_F_Orange";
 			name="Arma 3 Orange - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item13
+		class Item14
 		{
 			className="A3_Weapons_F";
 			name="Arma 3 Alpha - Weapons and Accessories";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item14
+		class Item15
 		{
 			className="ace_medical_treatment";
 			name="ACE3 - Medical Treatment";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item15
+		class Item16
 		{
 			className="UK3CB_Factions_ADC";
 			name="3CB Factions - ADC";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item16
+		class Item17
 		{
 			className="CUP_Misc3_Config";
 			name="CUP_Misc3_Config";
 		};
-		class Item17
+		class Item18
 		{
 			className="A3_Structures_F_Kart";
 			name="Arma 3 Karts - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item18
+		class Item19
 		{
 			className="A3_Soft_F_Orange";
 			name="Arma 3 Orange - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item19
+		class Item20
 		{
 			className="rhs_c_a2port_car";
 			name="A2 ported cars";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item20
+		class Item21
 		{
 			className="UK3CB_Factions_TKM";
 			name="3CB Factions - TKM";
-			author="3 Commando Brigade";
-			url="www.3commandobrigade.com";
-		};
-		class Item21
-		{
-			className="UK3CB_Factions_Vehicles_LandRover";
-			name="3CB Factions - Vehicles";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
@@ -363,7 +361,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=59;
+		items=58;
 		class Item0
 		{
 			dataType="Layer";
@@ -2852,7 +2850,7 @@ class Mission
 			alpha=0.69908476;
 			a=4;
 			b=4;
-			angle=228.3326;
+			angle=228.33255;
 			id=9647;
 		};
 		class Item19
@@ -7897,7 +7895,7 @@ class Mission
 			alpha=0.74567956;
 			a=1.5;
 			b=1.5;
-			angle=113.76694;
+			angle=113.76691;
 			id=9754;
 		};
 		class Item41
@@ -9218,22 +9216,6 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={5382.5635,7.1731033,5989.3765};
-				angles[]={0,3.4656959,0};
-			};
-			side="Empty";
-			flags=4;
-			class Attributes
-			{
-			};
-			id=10603;
-			type="UK3CB_B_G_LandRover_M2";
-		};
-		class Item53
-		{
-			dataType="Object";
-			class PositionInfo
-			{
 				position[]={5392.3892,7.2378502,5999.4717};
 				angles[]={0,3.3783395,0};
 			};
@@ -9245,7 +9227,7 @@ class Mission
 			id=10604;
 			type="UK3CB_B_M939_Closed_HIDF";
 		};
-		class Item54
+		class Item53
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9261,7 +9243,7 @@ class Mission
 			id=10605;
 			type="UK3CB_B_M939_Closed_HIDF";
 		};
-		class Item55
+		class Item54
 		{
 			dataType="Object";
 			class PositionInfo
@@ -9277,7 +9259,7 @@ class Mission
 			id=10606;
 			type="UK3CB_B_M939_Closed_HIDF";
 		};
-		class Item56
+		class Item55
 		{
 			dataType="Layer";
 			name="SUSASS Powerplay";
@@ -9522,7 +9504,7 @@ class Mission
 			};
 			id=10682;
 		};
-		class Item57
+		class Item56
 		{
 			dataType="Layer";
 			name="SUSASS Control Points";
@@ -9976,7 +9958,7 @@ class Mission
 			};
 			id=10683;
 		};
-		class Item58
+		class Item57
 		{
 			dataType="Layer";
 			name="SUASS Comms Station";
@@ -10327,11 +10309,11 @@ class Mission
 	{
 		class LinkIDProvider
 		{
-			nextID=14;
+			nextID=13;
 		};
 		class Links
 		{
-			items=14;
+			items=13;
 			class Item0
 			{
 				linkID=0;
@@ -10456,16 +10438,6 @@ class Mission
 			{
 				linkID=12;
 				item0=10606;
-				item1=9604;
-				class CustomData
-				{
-					type="Sync";
-				};
-			};
-			class Item13
-			{
-				linkID=13;
-				item0=10603;
 				item1=9604;
 				class CustomData
 				{

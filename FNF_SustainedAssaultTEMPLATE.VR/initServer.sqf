@@ -445,6 +445,7 @@ while {true} do {
   if (missionNamespace getvariable "fnf_playercount" > 5) then {_tier = 1};
   if (missionNamespace getvariable "fnf_playercount" > 11) then {_tier = 2};
   if (missionNamespace getvariable "fnf_playercount" > 19) then {_tier = 3};
+
   
 
   switch (_tier) do {

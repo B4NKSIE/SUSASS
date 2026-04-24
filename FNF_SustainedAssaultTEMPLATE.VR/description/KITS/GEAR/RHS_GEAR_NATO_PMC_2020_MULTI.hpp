@@ -1,7 +1,7 @@
 #include "..\undef.hpp" // Reset defines
 
 // put all rifle weapons
-#define RIFLE "rhs_weap_mk17_STD", "rhs_weap_g36kv", "UK3CB_M16A3","UK3CB_FAMAS_F1","rhsusf_weap_MP7A2","uk3cb_auga2","UK3CB_ACR_Rifle","rhs_weap_m27iar","UK3CB_HK33KA2_RIS"
+#define RIFLE "UK3CB_BAF_L85A3", "rhs_weap_mk17_STD", "rhs_weap_g36kv", "UK3CB_M16A3","UK3CB_FAMAS_F1","rhsusf_weap_MP7A2","uk3cb_auga2","UK3CB_ACR_Rifle","rhs_weap_m27iar","UK3CB_HK33KA2_RIS"
 // put all mags for the weapons above -- only the compatible ones for the player's weapon will be given
 #define RIFLE_MAG "rhs_mag_20Rnd_SCAR_762x51_m80_ball:8","rhs_mag_20Rnd_SCAR_762x51_m62_tracer:2","rhssaf_30rnd_556x45_EPR_G36:7","rhssaf_30rnd_556x45_Tracers_G36:4","rhs_mag_30Rnd_556x45_M855A1_Stanag:7","rhs_mag_30Rnd_556x45_M855A1_Stanag_Tracer_Red:4","UK3CB_FAMAS_25rnd_556x45:7","UK3CB_FAMAS_25rnd_556x45_Y:4","rhsusf_mag_40Rnd_46x30_FMJ:8","UK3CB_HK33_30rnd_556x45:7","UK3CB_HK33_30rnd_556x45_Y:4", "UK3CB_AUG_30Rnd_556x45_Magazine:7", "UK3CB_AUG_30Rnd_556x45_Magazine_R:4",
 // give Riflemen extra mags
@@ -34,8 +34,8 @@
 #define SMG_MAG "rhsusf_mag_40Rnd_46x30_FMJ:8", "UK3CB_MP5_30Rnd_9x19_Magazine:8"
 #define SMG_MAG_CREW "rhsusf_mag_40Rnd_46x30_FMJ:4", "UK3CB_MP5_30Rnd_9x19_Magazine:3"
 
-#define AR_RIFLE "UK3CB_G3SG1_RIS"
-#define AR_MAG "UK3CB_G3_50rnd_762x51:12"
+#define AR_RIFLE "UK3CB_G3SG1_RIS", "UK3CB_BAF_L110A2"
+#define AR_MAG "UK3CB_G3_50rnd_762x51:8", "UK3CB_BAF_556_100Rnd:8"
 #define AR_MAG_ASST "UK3CB_G3_50rnd_762x51:12"
 
 #define AT_LAUNCHER AT4(1)
@@ -46,7 +46,7 @@
 #define DM_RIFLE "rhs_weap_hk416d145", "rhs_weap_SCARH_FDE_LB", "UK3CB_ACR_Rifle_Long"
 #define DM_MAG "rhs_mag_30Rnd_556x45_M855A1_PMAG:11", "rhs_mag_20Rnd_SCAR_762x51_m80_ball:11", "rhs_mag_30Rnd_556x45_M855A1_Stanag_Pull:11"
 
-#define MMG_RIFLE "UK3CB_MG3", "rhs_weap_fnmag"
+#define MMG_RIFLE "UK3CB_MG3", "rhs_weap_fnmag", "UK3CB_BAF_L7A2"
 #define MMG_MAG "UK3CB_MG3_100rnd_762x51_YM:8", "rhsusf_100Rnd_762x51_m80a1epr:8"
 #define MMG_MAG_ASST "UK3CB_MG3_100rnd_762x51_YM:6", "rhsusf_100Rnd_762x51_m80a1epr:6"
 

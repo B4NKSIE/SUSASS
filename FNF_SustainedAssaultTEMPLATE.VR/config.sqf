@@ -128,7 +128,7 @@ fnf_airdropAssets = [];
 // UNIFORM AND GEAR CHOICES //
 
 //BLUFOR
-fnf_bluforUniform = "RHS_UNI_GEN_MODERNARMY_WDL_2020"; // CHANGE THIS
+fnf_bluforUniform = "RHS_UNI_ID_IRAQI_ARMY_2000"; // CHANGE THIS
 fnf_bluforGear = "RHS_GEAR_NATO_PMC_2020_MULTI";  // LEAVE THIS
 //fnf_bluforUniform = "RHS_UNI_ID_IRAQI_ARMY_2000";
 //fnf_bluforGear = "RHS_GEAR_NATO_PMC_2020_MULTI";
