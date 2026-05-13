@@ -223,7 +223,7 @@ _ppcooldown = 616;
   _ticketdiff = _blutickets - _opftickets;
 
   if ((_ticketdiff < -100) && (_powerplayno < 6)) then {
-    
+       
     ["TaskAssigned", ["", "Powerplay is starting!"]] remoteExec ["BIS_fnc_showNotification"];
     "alarm" remoteExec ["playSound", allPlayers];
     "powerplay_countdown" remoteExec ["playSound", allPlayers];
@@ -270,7 +270,7 @@ _ppcooldown = 616;
   };
 
   if ((_ticketdiff > 100) && (_powerplayno < 6)) then {
-    
+   
     ["TaskAssigned", ["", "Powerplay is starting!"]] remoteExec ["BIS_fnc_showNotification"];
     "alarm" remoteExec ["playSound", allPlayers];
     "powerplay_countdown" remoteExec ["playSound", allPlayers];     
@@ -325,8 +325,12 @@ uisleep 1;
 
 };};
 
-
- 
+nul = [fnf_sector_1] spawn {
+     while {true} do {  
+      uisleep 300;
+      execVM "airdrop.sqf";
+     };
+};
 
 nul = [fnf_sector_1] spawn {
   _newterm = spawnflag_5;
