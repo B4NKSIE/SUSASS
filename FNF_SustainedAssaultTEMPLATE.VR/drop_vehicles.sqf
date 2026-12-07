@@ -98,10 +98,19 @@ _crate attachTo [_para,[0,0,0]];
 
     _sniper = ["srifle_GM6_F", "optic_SOS", "5Rnd_127x108_Mag", 3];
     _at = ["rhs_weap_maaws", "rhs_optic_maaws", "rhs_mag_maaws_HE", 1];
-    _vss = ["rhs_weap_vss", "rhs_acc_pkas", "rhs_10rnd_9x39mm_SP5", 5];
+    _vss = ["rhs_weap_vss", "rhs_acc_pkas", "rhs_20rnd_9x39mm_SP6", 5];
     _shotgun = ["UK3CB_AA12", "optic_Yorris", "uk3cb_aa12_20rnd_12g_buckshot_magazine", 3];
+    _stoner = ["LMG_Mk200_F", "optic_Yorris", "200Rnd_65x39_cased_Box", 2];
+    _p90 = ["SMG_03C_black", "", "50Rnd_570x28_SMG_03", 3];
+    _demo = ["", "", "SatchelCharge_Remote_Mag", 2];
+    _apmine = ["", "", "APERSMine_Range_Mag", 2];
+    _tripmine = ["", "", "APERSTripMine_Wire_Mag", 2];
+    
 
-    _weapon = selectRandom [_sniper, _at, _vss, _shotgun];
+
+    _weapon = selectRandom [_sniper, _at, _vss, _shotgun,_stoner,_p90,_demo, _apmine,_tripmine];
+    _grenade = selectRandom ["ACE_M14", "rhssaf_mag_br_m75", "ACE_CTS9", "rhs_grenade_m1939l_mag", "rhs_grenade_m15_mag", "rhs_mag_mk3a2", "rhs_grenade_sthgr43_mag"];
+
     _gun = (_weapon select 0);
     _optic = (_weapon select 1);
     _ammo = (_weapon select 2);
@@ -111,6 +120,8 @@ _crate attachTo [_para,[0,0,0]];
 
      _crate addWeaponWithAttachmentsCargoGlobal [[_gun, "", "", _optic, [_ammo, -1], [], ""], 1];
      _crate addMagazineCargoGlobal [_ammo, _ammocount];
+     _crate addItemCargoGlobal ["SmokeShell", 2];
+     _crate addItemCargoGlobal [_grenade, 2];
 
     
     (boundingBoxReal _crate) params ["_min", "_max", "_diameter"];

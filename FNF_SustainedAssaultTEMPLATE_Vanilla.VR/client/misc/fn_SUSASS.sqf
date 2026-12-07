@@ -1,0 +1,1 @@
+systemChat "sqf function worked!";
